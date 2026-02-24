@@ -1,0 +1,85 @@
+.signup-container {
+    display: flex;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.signup-left {
+    flex: 1;
+    background: #c7e7ec;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.signup-left img {
+    color: #c7e7ec;
+    width: 80%;
+    max-width: 400px;
+
+}
+
+.signup-right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px;
+}
+
+.signup-right h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.signup-right p {
+    color: gray;
+    margin-bottom: 30px;
+}
+
+.signup-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.signup-form input {
+    border: none;
+    border-bottom: 1px solid #ccc;
+    padding: 12px 5px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    outline: none;
+}
+
+.create-btn {
+    background: #db4444;
+    color: white;
+    border: none;
+    padding: 12px;
+    margin-bottom: 15px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.create-btn:hover {
+    background: #c13535;
+}
+
+.google-btn {
+    background: white;
+    border: 1px solid #ccc;
+    padding: 12px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.login-text {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.login-text span {
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}

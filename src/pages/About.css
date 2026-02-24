@@ -1,0 +1,210 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+}
+
+/* Top Bar */
+.top-bar {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 8px;
+    font-size: 14px;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    background: white;
+    border-bottom: 1px solid #ddd;
+
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+    color: #db4444;
+}
+
+/* Nav Icons */
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background: #f5f5f5;
+    padding: 6px 10px;
+    border-radius: 5px;
+    gap: 5px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    background: transparent;
+}
+
+/* About Section */
+.about-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 60px;
+    gap: 40px;
+}
+
+.about-text {
+    width: 50%;
+}
+
+.about-text h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+    color: #555;
+    line-height: 1.6;
+}
+
+.about-image img {
+    background-color: #EB7EA8;
+    width: 537px;
+    height: 509px;
+    border-radius: 10px;
+}
+
+/* Stats Section */
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px;
+}
+
+.stat-card {
+    background: white;
+    padding: 30px;
+    text-align: center;
+    width: 200px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.stat-card svg {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.stat-card h2 {
+    margin-bottom: 5px;
+}
+
+.stat-card.active {
+    background: #db4444;
+    color: white;
+}
+
+
+
+.team-section {
+    padding: 80px 60px;
+    background: #f9f9f9;
+    text-align: center;
+}
+
+.team-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.team-card {
+    background: white;
+    border-color: black;
+    padding: 25px;
+    width: 300px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.team-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 8px;
+    transform: 3se;
+}
+
+.team-card h3 {
+    margin-top: 15px;
+    font-size: 20px;
+}
+
+.team-card p {
+    color: gray;
+    margin: 5px 0 10px;
+    font-size: 14px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.social-icons svg:hover {
+    color: #db4444;
+}
+
+/* Slider Dots */
+.slider-dots {
+    margin-top: 25px;
+}
+
+.slider-dots span {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #ccc;
+    border-radius: 50%;
+    margin: 0 5px;
+}
+
+.slider-dots .active {
+    background: #db4444;
+}

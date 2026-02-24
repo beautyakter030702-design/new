@@ -1,0 +1,40 @@
+/* Basic page styling */
+body,
+html,
+#root {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  /* হালকা ধূসর ব্যাকগ্রাউন্ড */
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Navbar styling */
+nav {
+  background-color: #007bff;
+  /* নীল navbar */
+  color: white;
+  padding: 1rem 2rem;
+}
+
+/* Content area */
+.content {
+  flex: 1;
+  /* Remaining space নেবে */
+  padding: 2rem;
+}
+
+/* Footer styling */
+footer {
+  background-color: #343a40;
+  /* ডার্ক গ্রে ফুঁটার */
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
